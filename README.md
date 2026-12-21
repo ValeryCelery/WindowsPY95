@@ -8,7 +8,7 @@ Yes, this is the "Windows 95 remade in Python" project. Contact email: contact.v
 
 ### ABOUT
 
-"WindowsPY 95" is a recreation of an original product "Microsoft Windows 95", made in Python using the library ``pygame``. The project's goal is to try and make it near-identical to the original product. While I cannot really recreate the monolithic kernel, I can at least recreate the UI, apps, and more. This project is mostly coded by a human. We make sure that AI-generated code **will** be reviewed by a human before updating the source code.
+"WindowsPY 95" is a recreation of an original product "Microsoft Windows 95" made in Python using the library ``pygame``. The project's goal is to try and remake the Windows 95 experience in Python. While I cannot really recreate the monolithic kernel, I can at least recreate the UI, apps, and more. This project is mostly coded by a human. We make sure that AI-generated code **will** be reviewed by a human before shipping it.
 
 ### PROGRESS
 
